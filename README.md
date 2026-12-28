@@ -6,6 +6,8 @@
 ![Platform](https://img.shields.io/badge/Platform-Linux%20%7C%20Windows%20%7C%20RTOS%20stub-green)
 ![Architecture](https://img.shields.io/badge/Architecture-Finite%20State%20Machine-orange)
 
+**[Watch my video about it here!](https://www.youtube.com/watch?v=-V6NZcBHIvY)**
+
 ## Overview
 
 Built to learn strict memory discipline, deterministic state machines and hardware abstraction in the style flight software uses. The engine is platform-free; one I/O port is linked in per target, with no `#ifdef` anywhere. The Linux port is the one that runs and is tested. The Windows port is syntax-checked only, and the RTOS port is a headless stub until a real RTOS port lands.
